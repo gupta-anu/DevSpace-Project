@@ -1,0 +1,11 @@
+package com.devspace;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication(scanBasePackages = "com.devspace")
+public class DevspaceApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(DevspaceApplication.class, args);
+    }
+}
